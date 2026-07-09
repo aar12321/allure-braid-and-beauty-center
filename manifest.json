@@ -1,0 +1,37 @@
+{
+  "business": "Allure Braid and Beauty Center",
+  "vertical": "beauty",
+  "category": "Braiding salon",
+  "city": "Murfreesboro TN",
+  "slug": "allure-braid-and-beauty-center",
+  "art_direction": "Charcoal + coral salon; modern friendly sans",
+  "theme_key": "charcoal-coral",
+  "layout_variant": 2,
+  "colors": {
+    "ink": "#1C1816",
+    "paper": "#FAF8F6",
+    "accent": "#E86A5C",
+    "secondary": "#2F6B5A"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(615) 267-3590",
+    "address": "222 Heritage Park Dr Ste 103B, Murfreesboro TN 37129",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
